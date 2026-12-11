@@ -77,7 +77,7 @@ education:
         description: |
           Thesis: Secondary atomization and solidification of molten metal in gas atomization.
           ◦ Developed an OpenFOAM CFD model to simulate gas atomization dynamics.
-          ◦ implemented a thermal model for droplet cooling and solidification.
+          ◦ Implemented a thermal model for droplet cooling and solidification.
           ◦ Verified the numerical implementation and validated results against experimental data.
           ◦ Automated simulation and data analysis pipeline by bash/shell scripting for local and remote linux machines.
       - title: "Guest Student | Energy Transition"
