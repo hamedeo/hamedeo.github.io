@@ -4,10 +4,10 @@ name: "Deo Trovatore"
 title: "Resume"
 experience:
   - institution: "Morpheidos Tech"
-    role: "Engineer and Founder"
+    role: "Independent consultant"
     period: "Mar 2025 - Present"
     location: "The Randstad, Netherlands"
-    description: "Mechanical analysis support."
+    description: "Product development and mechanical analysis support."
     bullets:
        - |
          Developed computational models (LBM, DSMC) to reduce simulation time supporting the design decisions for high-vacuum equipment.

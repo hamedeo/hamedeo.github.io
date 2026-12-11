@@ -1,18 +1,18 @@
 ---
 name: "Deo Trovatore"
 avatar: "HamedStar.png"
+/  〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰 Engineer of what moves 〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰
 shortBio: |
-  〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰 Engineer of what moves 〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰
-  I'm a Mechanical Engineer, working across energy and high-tech Industries, who specializes in mechanical design and analysis.
+  I am a Mechanical Engineer and Independent consultant. I completed my MSc across top research institutes in Europe and I worked for leading manufacturing companies such as ASML.
 institution: |
   Morpheidos Tech
   Eindhoven, Netherlands
 ---
 <meta name="description" content="..." />
 
-I am a **mechanical engineer** with a background in the high-tech and energy industries. I very much enjoy analysis and working with systems in motion, from rigid structures to fluid flow.
+I am a **mechanical engineer** with a background in the high-tech and energy industries, having worked for leading companies such as ASML, critical Semiconductor supplier, and Mobarakeh Steel Company, largest steel manufacturing plant in middle east. I bring several years of diverse professional experience to Morpheidos Tech, where I provide engineering services to support product development and industry challenges. I completed my MSc in Mechanical Engineering at the Polytechnic University of Turin and conducted my research on droplet dynamics and atomization modeling at Eindhoven University of Technology.
 
-<!-- As a **Mechanical Engineer** with a background in thermo-fluid systems and precision hardware, I specialize in mechanical design and engineering analysis. I support mechanical development through design, analysis, validation and technical problem-solving. Alongside my technical work, I have developed project coordination and stakeholder management experience that helps me move engineering activities from analysis and design through validation and implementation. -->
+<!-- I very much enjoy analysis and working with systems in motion, from rigid structures to fluid flow. -->
 
 <div class="theme-image">
   <img
