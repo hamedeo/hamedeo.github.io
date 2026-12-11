@@ -9,4 +9,4 @@ I know a lot of dad jokes. I enjoy reading psychoanalysis and long-distance cycl
 
 <h2 class="about-section-heading">Competency Domain</h2>
 
-**Product Development**, **Mechanical Design**, **Technical Calculation**, **Fluid & Thermal Analysis**, **Simulation**.
+**Product Development**, **Mechanical Design**, **Technical Analysis**, **Thermal & Fluid Analysis**.
