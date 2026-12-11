@@ -1,7 +1,7 @@
 ---
 name: "Deo Trovatore"
 avatar: "HamedStar.png"
-/  〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰 Engineer of what moves 〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰
+#  〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰 Engineer of what moves 〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰
 shortBio: |
   I am a Mechanical Engineer and Independent consultant. I completed my MSc across top research institutes in Europe and I worked for leading manufacturing companies such as ASML.
 institution: |
